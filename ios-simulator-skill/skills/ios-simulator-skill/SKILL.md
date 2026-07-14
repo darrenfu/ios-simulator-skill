@@ -1,6 +1,6 @@
 ---
 name: ios-simulator-skill
-version: 1.5.0
+version: 1.5.0.post1
 description: 29 production-ready scripts for iOS app testing, building, and automation. Provides semantic UI navigation, build automation, accessibility testing, and simulator lifecycle management. Optimized for AI agents with minimal token output.
 ---
 
@@ -28,6 +28,8 @@ python scripts/navigator.py --find-type TextField --enter-text "user@example.com
 ```
 
 All scripts support `--help` for detailed options and `--json` for machine-readable output.
+
+When working on Tada Words, read `profiles/tadawords-ios18.md` before building or testing. Its project, scheme, bundle-ID, orientation, and simulator-versus-device boundaries override generic examples in this file.
 
 ## Navigation Strategy
 

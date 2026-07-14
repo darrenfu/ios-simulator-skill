@@ -5,7 +5,7 @@
     "name": "Conor Luddy"
   },
   "license": "MIT",
-  "homepage": "https://github.com/conorluddy/ios-simulator-skill",
-  "repository": "https://github.com/conorluddy/ios-simulator-skill",
+  "homepage": "https://github.com/darrenfu/ios-simulator-skill",
+  "repository": "https://github.com/darrenfu/ios-simulator-skill",
   "keywords": ["ios", "simulator", "xcode", "testing", "accessibility", "automation"]
 }

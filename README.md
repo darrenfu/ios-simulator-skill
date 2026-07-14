@@ -4,6 +4,8 @@
 
 Production-ready skill for building, testing, and automating iOS apps. 27 scripts optimized for both human developers and AI agents.
 
+> **Tada Words compatibility fork:** This branch retains the generic simulator tooling and adds an iOS 18 / Swift 6.0 QA profile for the `TadaWords` and `TadaWordsLocalQA` schemes. Simulator results are explicitly separated from physical-device speech, audio, handwriting, and CloudKit acceptance.
+
 (If you'd prefer an MCP, [XC-MCP](https://github.com/conorluddy/xc-mcp))
 
 ## Xcode Build + Simulator Automation
@@ -30,10 +32,10 @@ In Claude Code:
 
 ```bash
 # Personal installation
-git clone https://github.com/conorluddy/ios-simulator-skill.git ~/.claude/skills/ios-simulator-skill
+git clone https://github.com/darrenfu/ios-simulator-skill.git ~/.claude/skills/ios-simulator-skill
 
 # Project installation
-git clone https://github.com/conorluddy/ios-simulator-skill.git .claude/skills/ios-simulator-skill
+git clone https://github.com/darrenfu/ios-simulator-skill.git .claude/skills/ios-simulator-skill
 ```
 
 Restart Claude Code. The skill loads automatically.
